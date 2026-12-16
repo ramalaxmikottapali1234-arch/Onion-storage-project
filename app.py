@@ -18,3 +18,10 @@ onion = pd.DataFrame({
 "APMC Price": [1350, 1400, 1300]
 })
 st.line_chart(onion.set_index("Date"))
+st.write("2. Onion Price vs APMC Price")
+onion = pd.DataFrame({
+"Date": ["1 Jan", "2 Jan", "3 Jan"],
+"Purchase Price": [1200, 1300, 1250],
+"APMC Price": [1350, 1400, 1300]
+})
+st.line_chart(onion.set_index("Date"))
