@@ -37,7 +37,7 @@ This project shows onion loss at different stages - Harvest, Transport, Storage,
 - Chart 8 - Final Summary
 
 ## Made By
-Ramalaxmi Putti
+Ramalaxmi 
 
 ## Tools Used
 Python + Streamlit + Pandas
