@@ -43,17 +43,9 @@ First Slice only. No total is final.
 - Assumption 2: Gonya Deola 45 kg tied to MARKET column.
 - Assumption 3: Rabi unassigned chawl split in proportion.
 - Assumption 4: Shree Om / Shri Om as one buyer.
-pany Ltd.
-17 Dec, 11:27 am
-Dear Ramalaxmi,
+- Assumption 5: If sale day has no Lasalgaon price, no comparison made, left blank.
+- Assumption 6: Advance payment not treated as sale price.
+- Assumption 7 / Open Point: Week 2 start date and scope are an open point as of 17 Dec. Waiting for Swati Madam's written confirmation before starting Week 2 - Load and Validate Files. No Week 2 work started.
 
-Thank you for your message and for the text of the Design Document. I still could not open the GitHub link, so I am judging from the team's message only.
-
-Your message says you have not started Week 2 and that you are waiting for my written confirmation. That is correct. Please do not start Week 2 until I confirm in writing.
-
-Please keep the Decision Log entry on the Week 2 start date and scope as an open point, as you have recorded it.
-
-Regards,
-Swati
 ## 9. Charts 1 to 8
 - Charts to be added in First Slice only after approval of next stage. No total is final.
